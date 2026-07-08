@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en" class="lang-en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Super K Karaoke &amp; Bar | Private Karaoke Rooms in Auckland · 奥克兰私密KTV包厢</title>
+<meta name="description" content="Super K Karaoke & Bar — private karaoke rooms, bar & food in Grafton, Auckland. Birthday parties, friends night, corporate events, girls night & late-night singing. Call 09-688 9688. 18+ · ID required · Drink responsibly.">
+<meta property="og:title" content="Super K Karaoke & Bar · Private Karaoke Rooms in Auckland">
+<meta property="og:description" content="Super K, just for super you! Private karaoke rooms + bar + food at 3 Arawa St, Grafton, Auckland. Book: 09-688 9688">
+<meta property="og:image" content="hero-desktop.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/jpeg" href="favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07060c;            /* deep space black */
+  --bg2:#0d0a18;           /* panel */
+  --bg3:#141024;           /* card */
+  --line:rgba(255,255,255,.08);
+  --purple:#8b5cf6;
+  --pink:#ff2e9a;
+  --cyan:#22d3ee;
+  --gold:#e8c46b;
+  --gold-lt:#f5e3b3;
+  --txt:#f4f1fa;
+  --txt2:#b9b3cc;
+  --txt3:#7d7694;
+  --grad-neon:linear-gradient(92deg,#22d3ee 0%,#8b5cf6 40%,#ff2e9a 100%);
+  --grad-gold:linear-gradient(92deg,#f5e3b3 0%,#e8c46b 50%,#c99b3f 100%);
+  --font-en:'Montserrat','Noto Sans SC',sans-serif;
+  --font-cn:'Noto Sans SC','Montserrat',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden;max-width:100%}
+body{background:var(--bg);color:var(--txt);font-family:var(--font-en);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--pink);color:#fff}
+
+/* ===== LANG SWITCH ===== */
+[data-lang]{display:none!important}
+[data-lang-inline]{display:none!important}
+.lang-en [data-lang="en"],.lang-zh [data-lang="zh"]{display:block!important}
+.lang-en [data-lang-inline="en"],.lang-zh [data-lang-inline="zh"]{display:inline!important}
+.lang-en span[data-lang="en"],.lang-zh span[data-lang="zh"]{display:inline!important}
+.lang-zh body,.lang-zh{font-family:var(--font-cn)}
+
+/* ===== UTILS ===== */
+.wrap{width:min(1200px,92%);margin:0 auto}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.sec-title{font-size:clamp(30px,4.2vw,52px);font-weight:900;line-height:1.12;letter-spacing:-.01em}
+.sec-title .neon{background:var(--grad-neon);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-sub{color:var(--txt2);font-size:clamp(15px,1.4vw,18px);max-width:680px;margin-top:14px}
+.sec-head{margin-bottom:48px}
+section{padding:96px 0;position:relative}
+.compliance{font-size:12px;color:var(--txt3);letter-spacing:.08em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.compliance::before{content:"18+";font-weight:900;font-size:10px;border:1.5px solid var(--txt3);border-radius:50%;width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.reveal.on{opacity:1;transform:none}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,3vw,40px);height:72px;transition:background .35s,box-shadow .35s,backdrop-filter .35s}
+nav.scrolled{background:rgba(7,6,12,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 1px 0 var(--line)}
+.nav-logo img{height:34px;width:auto}
+.nav-links{display:flex;align-items:center;gap:26px;list-style:none}
+.nav-links a{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--txt2);transition:color .2s;white-space:nowrap}
+.nav-links a:hover{color:#fff}
+.nav-right{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.lang-switch{display:flex;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang-btn{font-size:12px;font-weight:700;color:var(--txt3);cursor:pointer;padding:4px 12px;border-radius:999px;border:none;background:transparent;font-family:inherit;transition:all .2s}
+.lang-btn.active{background:#fff;color:#000}
+.nav-phone{display:flex;align-items:center;gap:8px;background:var(--grad-gold);color:#1a1305;padding:9px 20px;border-radius:999px;font-size:13.5px;font-weight:800;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.nav-phone:hover{transform:translateY(-1px);box-shadow:0 6px 22px rgba(232,196,107,.35)}
+.nav-burger{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.nav-burger span{display:block;width:22px;height:2px;background:#fff;margin:5px 0;border-radius:2px;transition:.3s}
+.mobile-menu{display:none;position:fixed;inset:72px 0 0 0;background:rgba(7,6,12,.97);backdrop-filter:blur(20px);z-index:290;padding:32px 8%;flex-direction:column;gap:4px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:20px;font-weight:800;padding:14px 0;border-bottom:1px solid var(--line);color:var(--txt)}
+.mobile-menu .mm-cta{margin-top:24px;background:var(--grad-gold);color:#1a1305;text-align:center;border-radius:999px;padding:15px;border:none;font-size:16px}
+
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:0 0 90px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('hero-desktop.jpg') center 30%/cover no-repeat}
+.hero-bg::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(7,6,12,.55) 0%,rgba(7,6,12,.1) 30%,rgba(7,6,12,.42) 62%,rgba(7,6,12,.96) 100%),
+  linear-gradient(74deg,rgba(7,6,12,.82) 0%,rgba(7,6,12,.34) 46%,rgba(7,6,12,0) 72%)}
+.hero .wrap{position:relative;z-index:2}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-lt);border:1px solid rgba(232,196,107,.35);background:rgba(7,6,12,.45);backdrop-filter:blur(6px);border-radius:999px;padding:9px 18px;margin-bottom:26px}
+.hero-eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pink);box-shadow:0 0 12px var(--pink)}
+.hero h1{font-size:clamp(40px,6.2vw,84px);font-weight:900;line-height:1.02;letter-spacing:-.02em;max-width:13ch}
+.hero h1 .neon{background:var(--grad-neon);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 26px rgba(139,92,246,.45))}
+.hero-cn{font-family:var(--font-cn);font-size:clamp(16px,2vw,22px);font-weight:700;color:var(--txt);margin-top:20px;letter-spacing:.02em}
+.hero-cn small{display:block;font-size:.78em;font-weight:500;color:var(--txt2);margin-top:6px;letter-spacing:.06em}
+.hero-slogan{margin-top:26px;font-size:clamp(17px,2vw,24px);font-weight:700;font-style:italic;background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:.02em}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:16px 32px;font-size:15px;font-weight:800;letter-spacing:.03em;cursor:pointer;border:none;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--grad-gold);color:#1a1305;box-shadow:0 8px 30px rgba(232,196,107,.28)}
+.btn-gold:hover{box-shadow:0 12px 40px rgba(232,196,107,.42)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.btn-neon{background:linear-gradient(92deg,rgba(139,92,246,.25),rgba(255,46,154,.25));color:#fff;border:1px solid rgba(255,46,154,.45)}
+.btn-neon:hover{box-shadow:0 8px 30px rgba(255,46,154,.3)}
+.hero-compliance{margin-top:30px}
+.hero-scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;color:var(--txt3);font-size:11px;letter-spacing:.3em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px}
+.hero-scroll::after{content:"";width:1px;height:34px;background:linear-gradient(180deg,var(--gold),transparent);animation:drop 2s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ===== MARQUEE ===== */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(139,92,246,.08),rgba(255,46,154,.08),rgba(34,211,238,.08));overflow:hidden;padding:18px 0}
+.marquee-track{display:flex;gap:56px;white-space:nowrap;animation:marq 30s linear infinite;width:max-content}
+.marquee-track span{font-size:13px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--txt2);display:flex;align-items:center;gap:56px}
+.marquee-track span::after{content:"✦";color:var(--gold);letter-spacing:0}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ===== FEATURES ===== */
+.features{background:var(--bg)}
+.feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.feat{background:linear-gradient(180deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:20px;padding:34px 28px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.feat:hover{transform:translateY(-6px);border-color:rgba(139,92,246,.5)}
+.feat::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--grad-neon);opacity:0;transition:opacity .3s}
+.feat:hover::before{opacity:1}
+.feat-icon{font-size:30px;margin-bottom:18px;filter:drop-shadow(0 0 14px rgba(255,46,154,.5))}
+.feat h3{font-size:17px;font-weight:800;margin-bottom:4px}
+.feat .cn{font-family:var(--font-cn);font-size:13px;color:var(--gold);font-weight:700;margin-bottom:10px}
+.feat p{font-size:13.5px;color:var(--txt2);line-height:1.65}
+
+/* ===== OCCASIONS ===== */
+.occasions{background:radial-gradient(1200px 600px at 80% -10%,rgba(139,92,246,.12),transparent),var(--bg2)}
+.occ-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.occ{position:relative;border-radius:22px;overflow:hidden;min-height:420px;display:flex;align-items:flex-end;border:1px solid var(--line);cursor:pointer;transition:transform .35s}
+.occ:hover{transform:translateY(-6px)}
+.occ-bg{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.occ:hover .occ-bg{transform:scale(1.06)}
+.occ::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,6,12,0) 30%,rgba(7,6,12,.55) 62%,rgba(7,6,12,.94) 100%)}
+.occ-body{position:relative;z-index:2;padding:26px}
+.occ-tag{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.24em;text-transform:uppercase;color:#0d0a18;background:var(--grad-gold);border-radius:999px;padding:5px 12px;margin-bottom:12px}
+.occ h3{font-size:24px;font-weight:900;line-height:1.15}
+.occ .cn{font-family:var(--font-cn);font-size:15px;font-weight:700;color:var(--gold-lt);margin-top:4px}
+.occ p{font-size:13.5px;color:var(--txt2);margin-top:10px;line-height:1.6}
+.occ-link{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;color:var(--cyan);margin-top:14px;letter-spacing:.04em}
+.occ-link::after{content:"→";transition:transform .25s}
+.occ:hover .occ-link::after{transform:translateX(5px)}
+
+/* ===== SPOTLIGHT (birthday / team / girls) ===== */
+.spot{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.spot.flip{grid-template-columns:1fr 1.05fr}
+.spot.flip .spot-img{order:2}
+.spot-img{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/4.6}
+.spot-img img{width:100%;height:100%;object-fit:cover}
+.spot-img::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 120px rgba(7,6,12,.35);border-radius:24px}
+.spot-glow{position:absolute;inset:-40px;background:radial-gradient(420px 420px at 50% 50%,rgba(255,46,154,.18),transparent 70%);z-index:-1}
+.spot h3{font-size:clamp(26px,3vw,40px);font-weight:900;line-height:1.1;margin-bottom:6px}
+.spot .cn-title{font-family:var(--font-cn);font-size:clamp(16px,1.8vw,20px);color:var(--gold);font-weight:900;margin-bottom:18px}
+.spot p{color:var(--txt2);font-size:15.5px;margin-bottom:14px;line-height:1.75}
+.spot ul{list-style:none;margin:18px 0 26px}
+.spot li{padding:9px 0 9px 30px;position:relative;color:var(--txt);font-size:14.5px;border-bottom:1px dashed var(--line)}
+.spot li::before{content:"✦";position:absolute;left:4px;color:var(--pink);text-shadow:0 0 10px var(--pink)}
+.spot li em{font-style:normal;color:var(--txt3);font-size:.88em}
+
+/* ===== ROOMS ===== */
+.rooms{background:var(--bg2)}
+.room-note{display:inline-flex;align-items:center;gap:10px;background:rgba(232,196,107,.09);border:1px solid rgba(232,196,107,.3);color:var(--gold-lt);font-size:13px;border-radius:12px;padding:12px 18px;margin-top:18px;line-height:1.5}
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.room{background:var(--bg3);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .3s,border-color .3s}
+.room:hover{transform:translateY(-6px);border-color:rgba(34,211,238,.45)}
+.room-photo{aspect-ratio:16/10;overflow:hidden}
+.room-photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.room:hover .room-photo img{transform:scale(1.07)}
+.room-body{padding:24px}
+.room-body h3{font-size:19px;font-weight:800}
+.room-body .cn{font-family:var(--font-cn);font-size:13.5px;color:var(--gold);font-weight:700;margin-top:2px}
+.room-specs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.room-specs span{font-size:11.5px;font-weight:700;letter-spacing:.05em;color:var(--txt2);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.room-cta{font-size:13px;font-weight:800;color:var(--cyan)}
+
+/* ===== FOOD ===== */
+.food-badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.food-badges span{font-size:12.5px;font-weight:700;color:var(--gold-lt);border:1px solid rgba(232,196,107,.35);border-radius:999px;padding:7px 16px}
+
+/* ===== PACKAGES ===== */
+.packages{background:radial-gradient(1000px 500px at 15% 0%,rgba(255,46,154,.1),transparent),var(--bg2)}
+.pack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pack{background:linear-gradient(180deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:24px;padding:36px 30px;position:relative;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}
+.pack:hover{transform:translateY(-6px)}
+.pack.hot{border-color:rgba(232,196,107,.55)}
+.pack.hot::before{content:"POPULAR PICK · 热门";position:absolute;top:18px;right:-42px;transform:rotate(38deg);background:var(--grad-gold);color:#1a1305;font-size:10px;font-weight:900;letter-spacing:.12em;padding:6px 48px}
+.pack h3{font-size:21px;font-weight:900}
+.pack .cn{font-family:var(--font-cn);font-size:14px;color:var(--gold);font-weight:700;margin-top:2px;margin-bottom:18px}
+.pack-price{font-size:15px;font-weight:800;color:var(--txt2);background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.2);border-radius:12px;padding:14px;text-align:center;margin-bottom:20px;line-height:1.5}
+.pack ul{list-style:none;flex:1}
+.pack li{padding:8px 0 8px 26px;position:relative;font-size:14px;color:var(--txt2);border-bottom:1px dashed var(--line)}
+.pack li::before{content:"✓";position:absolute;left:2px;color:var(--cyan);font-weight:900}
+.pack .btn{margin-top:24px;width:100%}
+
+/* ===== GALLERY ===== */
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.gal{border-radius:18px;overflow:hidden;position:relative;cursor:zoom-in;border:1px solid var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal:hover img{transform:scale(1.08)}
+.gal:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal:nth-child(4){grid-row:span 2}
+.gal::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(7,6,12,.5));opacity:0;transition:opacity .3s}
+.gal:hover::after{opacity:1}
+.gal-note{text-align:center;color:var(--txt3);font-size:12.5px;margin-top:18px;letter-spacing:.06em}
+.lightbox{position:fixed;inset:0;background:rgba(4,3,8,.94);z-index:400;display:none;align-items:center;justify-content:center;padding:4vw;cursor:zoom-out}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 80px rgba(0,0,0,.7)}
+
+/* ===== FAQ ===== */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin-top:8px}
+.faq{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:none;color:var(--txt);font-family:inherit;font-size:15.5px;font-weight:700;text-align:left;padding:20px 40px 20px 0;cursor:pointer;position:relative;line-height:1.45}
+.faq-q .cn{display:block;font-family:var(--font-cn);font-size:.85em;color:var(--txt3);font-weight:500;margin-top:2px}
+.faq-q::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;color:var(--gold);transition:transform .3s}
+.faq.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;color:var(--txt2);font-size:14px;line-height:1.7}
+.faq.open .faq-a{max-height:340px}
+.faq-a div{padding:0 0 20px}
+.faq-a .tbc{color:var(--gold-lt);font-weight:700}
+
+/* ===== CONTACT ===== */
+.contact{background:radial-gradient(900px 500px at 85% 100%,rgba(34,211,238,.1),transparent),var(--bg2)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,60px)}
+.c-card{background:var(--bg3);border:1px solid var(--line);border-radius:22px;padding:30px;margin-bottom:18px}
+.c-card h4{font-size:12px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.c-big{font-size:clamp(26px,3vw,38px);font-weight:900;letter-spacing:.01em}
+.c-big a{background:var(--grad-neon);-webkit-background-clip:text;background-clip:text;color:transparent}
+.c-card p{color:var(--txt2);font-size:14.5px;margin-top:6px}
+.c-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.c-links .btn{padding:12px 22px;font-size:13.5px}
+.map-box{border-radius:22px;overflow:hidden;border:1px solid var(--line);min-height:420px;position:relative}
+.map-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.2) contrast(1.05)}
+.hours-line{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:9px 0;font-size:14px;color:var(--txt2)}
+.hours-line b{color:var(--txt)}
+
+/* ===== FOOTER ===== */
+footer{background:#040308;border-top:1px solid var(--line);padding:60px 0 110px}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:36px;align-items:flex-start}
+.foot-brand img{height:44px;margin-bottom:16px}
+.foot-brand p{color:var(--txt3);font-size:13px;max-width:320px}
+.foot-col h5{font-size:11px;font-weight:900;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.foot-col a,.foot-col span{display:block;color:var(--txt2);font-size:13.5px;padding:4px 0}
+.foot-col a:hover{color:#fff}
+.foot-bottom{margin-top:44px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;color:var(--txt3);font-size:12px}
+
+/* ===== STICKY BAR ===== */
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:350;display:none;grid-template-columns:1fr 1fr 1fr;background:rgba(10,8,18,.92);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.sticky-bar a{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:800;padding:12px 6px;border-radius:12px;margin:0 4px}
+.sb-call{background:var(--grad-gold);color:#1a1305}
+.sb-book{background:linear-gradient(92deg,var(--purple),var(--pink));color:#fff}
+.sb-ig{background:rgba(255,255,255,.08);color:#fff;border:1px solid var(--line)}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:1024px){
+  .feat-grid{grid-template-columns:repeat(2,1fr)}
+  .occ-grid{grid-template-columns:repeat(2,1fr)}
+  .room-grid{grid-template-columns:repeat(2,1fr)}
+  .pack-grid{grid-template-columns:1fr;max-width:520px;margin:0 auto}
+  .gal-grid{grid-template-columns:repeat(3,1fr);grid-auto-rows:180px}
+  .gal:nth-child(1){grid-column:span 2;grid-row:span 2}
+}
+@media (max-width:820px){
+  section{padding:70px 0}
+  .nav-links{display:none}
+  .nav-phone{display:none}
+  .nav-burger{display:block}
+  .hero{align-items:flex-end;padding-bottom:110px}
+  .hero-bg{background-image:url('hero-mobile.jpg');background-position:center 25%}
+  .hero h1{font-size:clamp(38px,11vw,54px)}
+  .hero-ctas .btn{flex:1 1 44%;padding:15px 10px;font-size:14px}
+  .spot,.spot.flip{grid-template-columns:1fr}
+  .spot.flip .spot-img{order:0}
+  .spot-img{aspect-ratio:4/3.4}
+  .occ-grid{grid-template-columns:1fr}
+  .occ{min-height:340px}
+  .room-grid{grid-template-columns:1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .feat-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .feat{padding:24px 18px}
+  .sticky-bar{display:grid}
+  footer{padding-bottom:130px}
+  .hero-scroll{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav id="nav">
+  <a class="nav-logo" href="#top" aria-label="Super K Karaoke &amp; Bar">
+    <img src="logo.png" alt="SUPER K Karaoke &amp; Bar">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#rooms"><span data-lang-inline="en">Rooms</span><span data-lang-inline="zh">包厢</span></a></li>
+    <li><a href="#occasions"><span data-lang-inline="en">Occasions</span><span data-lang-inline="zh">聚会场景</span></a></li>
+    <li><a href="#birthday"><span data-lang-inline="en">Birthday</span><span data-lang-inline="zh">生日派对</span></a></li>
+    <li><a href="#team"><span data-lang-inline="en">Team Building</span><span data-lang-inline="zh">公司团建</span></a></li>
+    <li><a href="#food"><span data-lang-inline="en">Food &amp; Drinks</span><span data-lang-inline="zh">餐酒</span></a></li>
+    <li><a href="#packages"><span data-lang-inline="en">Packages</span><span data-lang-inline="zh">套餐</span></a></li>
+    <li><a href="#gallery"><span data-lang-inline="en">Gallery</span><span data-lang-inline="zh">实景</span></a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button class="lang-btn active" data-setlang="en">EN</button>
+      <button class="lang-btn" data-setlang="zh">中文</button>
+    </div>
+    <a class="nav-phone" href="tel:+6496889688">☎ 09-688 9688</a>
+    <button class="nav-burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#rooms"><span data-lang-inline="en">Rooms</span><span data-lang-inline="zh">包厢</span></a>
+  <a href="#occasions"><span data-lang-inline="en">Occasions</span><span data-lang-inline="zh">聚会场景</span></a>
+  <a href="#birthday"><span data-lang-inline="en">Birthday Party</span><span data-lang-inline="zh">生日派对</span></a>
+  <a href="#team"><span data-lang-inline="en">Team Building</span><span data-lang-inline="zh">公司团建</span></a>
+  <a href="#girls"><span data-lang-inline="en">Girls Night</span><span data-lang-inline="zh">姐妹局</span></a>
+  <a href="#food"><span data-lang-inline="en">Food &amp; Drinks</span><span data-lang-inline="zh">餐酒</span></a>
+  <a href="#packages"><span data-lang-inline="en">Packages</span><span data-lang-inline="zh">派对套餐</span></a>
+  <a href="#gallery"><span data-lang-inline="en">Gallery</span><span data-lang-inline="zh">门店实景</span></a>
+  <a href="#faq">FAQ</a>
+  <a href="#book"><span data-lang-inline="en">Contact &amp; Book</span><span data-lang-inline="zh">联系预订</span></a>
+  <a class="mm-cta" href="tel:+6496889688">☎ Call 09-688 9688</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hero-eyebrow"><span data-lang-inline="en">Auckland · Grafton — Private Karaoke &amp; Bar</span><span data-lang-inline="zh">奥克兰 · Grafton — 私密KTV · 酒吧 · 餐</span></div>
+    <h1 data-lang="en">Private Karaoke<br>Rooms in <span class="neon">Auckland</span></h1>
+    <h1 data-lang="zh" style="font-family:var(--font-cn)">奥克兰高品质<br><span class="neon">私密 K 歌</span>派对空间</h1>
+    <div class="hero-cn" data-lang="en">奥克兰高品质私密 K 歌派对空间
+      <small>Birthday parties · Friends night · Corporate events · Girls night · Late-night singing</small>
+    </div>
+    <div class="hero-cn" data-lang="zh">Private Karaoke Rooms &amp; Party Space in Auckland
+      <small>生日聚会 · 朋友局 · 公司团建 · 姐妹局 · 深夜K歌</small>
+    </div>
+    <div class="hero-slogan">“Super K, just for super you!”</div>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="#book"><span data-lang-inline="en">Book a Room</span><span data-lang-inline="zh">立即订房</span></a>
+      <a class="btn btn-ghost" href="tel:+6496889688">☎ 09-688 9688</a>
+      <a class="btn btn-neon" href="https://www.instagram.com/superk_ktv/" target="_blank" rel="noopener">Instagram DM</a>
+      <a class="btn btn-ghost" href="#book"><span data-lang-inline="en">WeChat Booking*</span><span data-lang-inline="zh">微信预订*</span></a>
+    </div>
+    <div class="compliance hero-compliance"><span data-lang-inline="en">18+ only · ID required · Drink responsibly</span><span data-lang-inline="zh">仅限18岁以上 · 需出示证件 · 理性饮酒</span></div>
+  </div>
+  <div class="hero-scroll"><span data-lang-inline="en">Scroll</span><span data-lang-inline="zh">下滑</span></div>
+</header>
+
+<!-- ================= MARQUEE ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Private Rooms</span><span>LED Screen Walls</span><span>Pro Sound</span><span>Bar &amp; Food</span><span>Grafton · Auckland</span><span>Super K, just for super you!</span><span>Birthday</span><span>Team Building</span><span>Girls Night</span><span>Late Night</span>
+    <span>Private Rooms</span><span>LED Screen Walls</span><span>Pro Sound</span><span>Bar &amp; Food</span><span>Grafton · Auckland</span><span>Super K, just for super you!</span><span>Birthday</span><span>Team Building</span><span>Girls Night</span><span>Late Night</span>
+  </div>
+</div>
+
+<!-- ================= FEATURES ================= -->
+<section class="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang-inline="en">Why Super K</span><span data-lang-inline="zh">为什么选 Super K</span></div>
+      <h2 class="sec-title" data-lang="en">Not just karaoke.<br>Your <span class="neon">private party universe</span>.</h2>
+      <h2 class="sec-title" data-lang="zh">不只是唱歌,<br>是一间<span class="neon">属于你们的派对宇宙</span></h2>
+      <p class="sec-sub" data-lang="en">Deep-space interiors, floor-to-ceiling LED visuals, mirror-finished details and champagne-gold warmth — designed for nights that deserve better than "just dinner".</p>
+      <p class="sec-sub" data-lang="zh">深空色调的室内设计、整面LED视觉墙、镜面细节与香槟金氛围——为那些"不想只吃顿饭"的夜晚而生。</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat reveal"><div class="feat-icon">🎤</div><h3 data-lang="en">Fully Private Rooms</h3><h3 data-lang="zh">全私密独立包厢</h3><div class="cn" data-lang="en">全私密独立包厢</div><div class="cn" data-lang="zh">Fully Private Rooms</div><p data-lang="en">Your own room, your own playlist, your own volume. No strangers, no stage fright.</p><p data-lang="zh">整间包厢只属于你们:自己的歌单、自己的音量,没有陌生人,不怯场。</p></div>
+      <div class="feat reveal"><div class="feat-icon">🌌</div><h3 data-lang="en">LED Galaxy Visuals</h3><h3 data-lang="zh">LED 星际视觉墙</h3><div class="cn" data-lang="en">LED 星际视觉墙</div><div class="cn" data-lang="zh">LED Galaxy Visuals</div><p data-lang="en">Immersive screen walls and cosmic-themed lighting that turn every song into a music video.</p><p data-lang="zh">沉浸式大屏与宇宙主题灯光,让每一首歌都像在拍MV。</p></div>
+      <div class="feat reveal"><div class="feat-icon">🍸</div><h3 data-lang="en">Bar &amp; Kitchen</h3><h3 data-lang="zh">酒吧 + 餐食</h3><div class="cn" data-lang="en">酒吧 + 餐食</div><div class="cn" data-lang="zh">Bar &amp; Kitchen</div><p data-lang="en">Drinks and food delivered to your room, so the night never has to pause. 18+ · ID required.</p><p data-lang="zh">酒水与餐食直接送进包厢,派对不用暂停。仅限18+,需出示证件。</p></div>
+      <div class="feat reveal"><div class="feat-icon">📍</div><h3 data-lang="en">Central Grafton</h3><h3 data-lang="zh">中区 Grafton 好找</h3><div class="cn" data-lang="en">中区 Grafton 好找</div><div class="cn" data-lang="zh">Central Grafton</div><p data-lang="en">3 Arawa St, Grafton — minutes from Auckland CBD, easy to gather the whole crew.</p><p data-lang="zh">3 Arawa St, Grafton,几分钟到市中心,大家集合都方便。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OCCASIONS ================= -->
+<section class="occasions" id="occasions">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang-inline="en">Pick Your Occasion</span><span data-lang-inline="zh">选一个聚会理由</span></div>
+      <h2 class="sec-title" data-lang="en">Every great night<br>starts with a <span class="neon">reason</span>.</h2>
+      <h2 class="sec-title" data-lang="zh">每一个精彩的夜晚<br>都有一个<span class="neon">聚会理由</span></h2>
+      <p class="sec-sub" data-lang="en">Birthday, promotion, reunion, or just a Friday — tell us the occasion and we'll set the room.</p>
+      <p class="sec-sub" data-lang="zh">生日、升职、老友重聚,或者只是一个普通周五——告诉我们理由,包厢我们来准备。</p>
+    </div>
+    <div class="occ-grid">
+      <a class="occ reveal" href="#birthday">
+        <div class="occ-bg" style="background-image:url('occ-birthday.jpg')"></div>
+        <div class="occ-body"><span class="occ-tag">Most Booked</span>
+          <h3 data-lang="en">Birthday Room Ready</h3><h3 data-lang="zh">生日包厢已就位</h3>
+          <div class="cn" data-lang="en">奥克兰生日K歌派对</div><div class="cn" data-lang="zh">Birthday Karaoke Party</div>
+          <p data-lang="en">Cake, friends, your favourite songs — a birthday that doesn't end at dessert.</p>
+          <p data-lang="zh">蛋糕、朋友、你最爱的歌——生日不该在甜点后就散场。</p>
+          <span class="occ-link" data-lang="en">Plan your birthday</span><span class="occ-link" data-lang="zh">安排生日局</span>
+        </div>
+      </a>
+      <a class="occ reveal" href="#girls">
+        <div class="occ-bg" style="background-image:url('occ-girls.jpg')"></div>
+        <div class="occ-body"><span class="occ-tag">Photo Friendly</span>
+          <h3 data-lang="en">Girls Night Out</h3><h3 data-lang="zh">姐妹局安排上</h3>
+          <div class="cn" data-lang="en">奥克兰姐妹K歌局</div><div class="cn" data-lang="zh">Girls Night · Hens Night</div>
+          <p data-lang="en">Private, safe, gorgeous lighting — sing, chat and get the photos.</p>
+          <p data-lang="zh">私密、安全、灯光好看——能唱能聊,还能拍到好照片。</p>
+          <span class="occ-link" data-lang="en">Plan a girls night</span><span class="occ-link" data-lang="zh">安排姐妹局</span>
+        </div>
+      </a>
+      <a class="occ reveal" href="#team">
+        <div class="occ-bg" style="background-image:url('occ-team.jpg')"></div>
+        <div class="occ-body"><span class="occ-tag">Corporate</span>
+          <h3 data-lang="en">Team Night at Super K</h3><h3 data-lang="zh">公司团建之夜</h3>
+          <div class="cn" data-lang="en">奥克兰公司团建K歌派对</div><div class="cn" data-lang="zh">Corporate Karaoke Party</div>
+          <p data-lang="en">Easier than an icebreaker, more fun than a dinner. Watch the team warm up fast.</p>
+          <p data-lang="zh">比破冰游戏轻松,比聚餐有趣,团队气氛热得特别快。</p>
+          <span class="occ-link" data-lang="en">Plan a team night</span><span class="occ-link" data-lang="zh">安排团建</span>
+        </div>
+      </a>
+      <a class="occ reveal" href="#book">
+        <div class="occ-bg" style="background-image:url('occ-friends.jpg')"></div>
+        <div class="occ-body"><span class="occ-tag">Weekend</span>
+          <h3 data-lang="en">Friends Night</h3><h3 data-lang="zh">朋友局</h3>
+          <div class="cn" data-lang="en">朋友聚会 · 周末夜生活</div><div class="cn" data-lang="zh">Friends Gathering</div>
+          <p data-lang="en">Sing loud. Laugh louder. The room is private — the energy is not.</p>
+          <p data-lang="zh">大声唱,笑更大声。包厢是私密的,气氛可藏不住。</p>
+          <span class="occ-link" data-lang="en">Get the crew in</span><span class="occ-link" data-lang="zh">召集朋友</span>
+        </div>
+      </a>
+      <a class="occ reveal" href="#book">
+        <div class="occ-bg" style="background-image:url('occ-rainy.jpg')"></div>
+        <div class="occ-body"><span class="occ-tag">Rainy Day</span>
+          <h3 data-lang="en">Rainy Night? K Night.</h3><h3 data-lang="zh">下雨天?来K歌</h3>
+          <div class="cn" data-lang="en">奥克兰雨天室内娱乐</div><div class="cn" data-lang="zh">Indoor Entertainment</div>
+          <p data-lang="en">Cold rain outside, warm neon inside. Auckland weather finally has an answer.</p>
+          <p data-lang="zh">外面下着雨,里面亮着灯。奥克兰的天气,终于有了应对方案。</p>
+          <span class="occ-link" data-lang="en">Escape the rain</span><span class="occ-link" data-lang="zh">进来避雨</span>
+        </div>
+      </a>
+      <a class="occ reveal" href="#book">
+        <div class="occ-bg" style="background-image:url('occ-afterwork.jpg')"></div>
+        <div class="occ-body"><span class="occ-tag">Late Night</span>
+          <h3 data-lang="en">After Work, After Dark</h3><h3 data-lang="zh">下班局 · 深夜场</h3>
+          <div class="cn" data-lang="en">下班后的第二现场</div><div class="cn" data-lang="zh">Late Night Session</div>
+          <p data-lang="en">From dinner to karaoke — keep the night going, your own room till late.</p>
+          <p data-lang="zh">晚饭只是开场,唱到深夜才是正题。</p>
+          <span class="occ-link" data-lang="en">Keep the night going</span><span class="occ-link" data-lang="zh">继续这一夜</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROOMS ================= -->
+<section class="rooms" id="rooms">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang-inline="en">The Rooms</span><span data-lang-inline="zh">包厢实景</span></div>
+      <h2 class="sec-title" data-lang="en">Rooms that make<br>everyone go <span class="neon">"wow"</span>.</h2>
+      <h2 class="sec-title" data-lang="zh">一推开门,<br>就会"<span class="neon">哇</span>"出声的包厢</h2>
+      <p class="sec-sub" data-lang="en">Every room is fully private, with immersive LED visuals, pro audio and plush seating. These are real photos of the venue.</p>
+      <p class="sec-sub" data-lang="zh">每间包厢都完全私密,配沉浸式LED视觉、专业音响与舒适卡座。以下全部为门店真实拍摄。</p>
+      <div class="room-note">ⓘ <span data-lang-inline="en">Room types, capacities &amp; rates: [to confirm] — call 09-688 9688 for tonight's availability.</span><span data-lang-inline="zh">房型数量、可容纳人数与价格:[待确认]——请致电 09-688 9688 查询当晚房态。</span></div>
+    </div>
+    <div class="room-grid">
+      <div class="room reveal">
+        <div class="room-photo"><img src="venue-3.jpg" alt="Large LED party room at Super K" loading="lazy"></div>
+        <div class="room-body">
+          <h3 data-lang="en">Immersive LED Party Room</h3><h3 data-lang="zh">沉浸式 LED 派对厅</h3>
+          <div class="cn" data-lang="en">沉浸式 LED 派对厅</div><div class="cn" data-lang="zh">Immersive LED Party Room</div>
+          <div class="room-specs"><span data-lang-inline="en">Capacity [to confirm]</span><span data-lang-inline="zh">人数[待确认]</span><span data-lang-inline="en">Wrap-around LED wall</span><span data-lang-inline="zh">环绕LED大屏</span><span data-lang-inline="en">Best for big parties</span><span data-lang-inline="zh">适合大型派对</span></div>
+          <a class="room-cta" href="#book"><span data-lang-inline="en">Ask for availability →</span><span data-lang-inline="zh">查询房态 →</span></a>
+        </div>
+      </div>
+      <div class="room reveal">
+        <div class="room-photo"><img src="venue-1.jpg" alt="Neon private karaoke room at Super K" loading="lazy"></div>
+        <div class="room-body">
+          <h3 data-lang="en">Neon Lounge Room</h3><h3 data-lang="zh">霓虹环绕包厢</h3>
+          <div class="cn" data-lang="en">霓虹环绕包厢</div><div class="cn" data-lang="zh">Neon Lounge Room</div>
+          <div class="room-specs"><span data-lang-inline="en">Capacity [to confirm]</span><span data-lang-inline="zh">人数[待确认]</span><span data-lang-inline="en">Cyan &amp; violet light lines</span><span data-lang-inline="zh">青紫光带</span><span data-lang-inline="en">Friends &amp; date night</span><span data-lang-inline="zh">朋友局/约会</span></div>
+          <a class="room-cta" href="#book"><span data-lang-inline="en">Ask for availability →</span><span data-lang-inline="zh">查询房态 →</span></a>
+        </div>
+      </div>
+      <div class="room reveal">
+        <div class="room-photo"><img src="venue-5.jpg" alt="Astronaut themed lounge at Super K" loading="lazy"></div>
+        <div class="room-body">
+          <h3 data-lang="en">Galaxy Theme Lounge</h3><h3 data-lang="zh">宇宙主题厅</h3>
+          <div class="cn" data-lang="en">宇宙主题厅</div><div class="cn" data-lang="zh">Galaxy Theme Lounge</div>
+          <div class="room-specs"><span data-lang-inline="en">Capacity [to confirm]</span><span data-lang-inline="zh">人数[待确认]</span><span data-lang-inline="en">Astronaut art wall</span><span data-lang-inline="zh">宇航员主题墙</span><span data-lang-inline="en">Photo spot</span><span data-lang-inline="zh">出片圣地</span></div>
+          <a class="room-cta" href="#book"><span data-lang-inline="en">Ask for availability →</span><span data-lang-inline="zh">查询房态 →</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BIRTHDAY ================= -->
+<section id="birthday">
+  <div class="wrap">
+    <div class="spot">
+      <div class="spot-img reveal"><div class="spot-glow"></div><img src="occ-birthday.jpg" alt="Birthday karaoke party at Super K Auckland" loading="lazy"></div>
+      <div class="reveal">
+        <div class="eyebrow"><span data-lang-inline="en">Birthday Party</span><span data-lang-inline="zh">生日派对</span></div>
+        <h3 data-lang="en">Make your birthday night <span class="neon" style="background:var(--grad-neon);-webkit-background-clip:text;background-clip:text;color:transparent">easy</span>.</h3>
+        <h3 data-lang="zh">生日这晚,交给我们就好</h3>
+        <div class="cn-title" data-lang="en">生日不一定只吃饭——订一间私密K歌包厢,一次到位</div>
+        <div class="cn-title" data-lang="zh">Bring your friends, choose your room, let the music set the mood.</div>
+        <p data-lang="en">Bring your friends, choose your room, and let the music set the mood. Friends, music, lighting, drinks and atmosphere — sorted in one booking.</p>
+        <p data-lang="zh">生日不一定只吃饭。订一间私密K歌包厢:朋友、音乐、灯光、酒水和氛围,一次到位。餐厅散得早,包厢唱到晚。</p>
+        <ul>
+          <li data-lang="en">Private room reserved for your crew <em>— capacity options [to confirm]</em></li>
+          <li data-lang="zh">整间包厢只留给你们这群人 <em>——容纳人数[待确认]</em></li>
+          <li data-lang="en">Bring-your-own cake friendly <em>— decoration options [to confirm]</em></li>
+          <li data-lang="zh">可自带生日蛋糕 <em>——生日布置选项[待确认]</em></li>
+          <li data-lang="en">Drinks &amp; food to the room <em>— 18+ · ID required</em></li>
+          <li data-lang="zh">酒水餐食直送包厢 <em>——仅限18+ · 需证件</em></li>
+          <li data-lang="en">Birthday month? Ask about packages <em>— [details to confirm]</em></li>
+          <li data-lang="zh">生日当月有无优惠?欢迎咨询 <em>——[套餐待确认]</em></li>
+        </ul>
+        <a class="btn btn-gold" href="#book"><span data-lang-inline="en">Book a Birthday Room</span><span data-lang-inline="zh">预订生日包厢</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section id="team" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="spot flip">
+      <div class="spot-img reveal"><div class="spot-glow" style="background:radial-gradient(420px 420px at 50% 50%,rgba(232,196,107,.16),transparent 70%)"></div><img src="occ-team.jpg" alt="Corporate team building karaoke night at Super K Auckland" loading="lazy"></div>
+      <div class="reveal">
+        <div class="eyebrow"><span data-lang-inline="en">Corporate &amp; Team Building</span><span data-lang-inline="zh">公司活动 · 团建</span></div>
+        <h3 data-lang="en">The icebreaker that <span style="background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent">actually works</span>.</h3>
+        <h3 data-lang="zh">最有效的破冰方式,是一间包厢</h3>
+        <div class="cn-title" data-lang="en">公司聚会不一定只有吃饭,K歌包厢更轻松、更有互动</div>
+        <div class="cn-title" data-lang="zh">A private karaoke room brings the team together, fast.</div>
+        <p data-lang="en">A private karaoke room is an easy way to break the ice, bring the team together, and make the night feel less formal. Perfect for team nights, farewells and end-of-year celebrations.</p>
+        <p data-lang="zh">公司聚会不一定只有吃饭。K歌包厢更轻松、更有互动,也更容易让团队气氛热起来——团建、欢送会、年末庆功都合适。</p>
+        <ul>
+          <li data-lang="en">Group bookings for teams large &amp; small <em>— group size options [to confirm]</em></li>
+          <li data-lang="zh">大小团队都可预订 <em>——团体人数方案[待确认]</em></li>
+          <li data-lang="en">Food &amp; drinks in-room, no venue-hopping <em>— menu [to confirm]</em></li>
+          <li data-lang="zh">餐食酒水都在包厢内解决,不用转场 <em>——菜单[待确认]</em></li>
+          <li data-lang="en">Xmas &amp; end-of-year dates book out — enquire early</li>
+          <li data-lang="zh">圣诞与年末档期紧俏,建议提前咨询</li>
+          <li data-lang="en">Full venue hire for company events <em>— [to confirm]</em></li>
+          <li data-lang="zh">公司活动可洽包场 <em>——[待确认]</em></li>
+        </ul>
+        <a class="btn btn-gold" href="#book"><span data-lang-inline="en">Enquire for Your Team</span><span data-lang-inline="zh">团建咨询</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GIRLS NIGHT ================= -->
+<section id="girls">
+  <div class="wrap">
+    <div class="spot">
+      <div class="spot-img reveal"><div class="spot-glow" style="background:radial-gradient(420px 420px at 50% 50%,rgba(139,92,246,.2),transparent 70%)"></div><img src="occ-girls.jpg" alt="Girls night out in a private karaoke room at Super K Auckland" loading="lazy"></div>
+      <div class="reveal">
+        <div class="eyebrow"><span data-lang-inline="en">Girls Night · Hens Night</span><span data-lang-inline="zh">姐妹局 · 闺蜜局</span></div>
+        <h3 data-lang="en">Private room. <span class="neon" style="background:var(--grad-neon);-webkit-background-clip:text;background-clip:text;color:transparent">Big energy.</span></h3>
+        <h3 data-lang="zh">姐妹局,不将就</h3>
+        <div class="cn-title" data-lang="en">想拍照又想唱歌?私密包厢一次满足</div>
+        <div class="cn-title" data-lang="zh">Sing, chat, and get the photos — all in your own room.</div>
+        <p data-lang="en">Not a loud bar, not a boring café. A private room with gorgeous lighting where you can sing, catch up, celebrate the bride-to-be — and actually hear each other talk.</p>
+        <p data-lang="zh">不想去太吵的酒吧,又想有气氛?私密包厢灯光好看、音乐自己选,能唱歌能聊天,还能拍出一整组好照片。</p>
+        <ul>
+          <li data-lang="en">Safe &amp; fully private — your room, your people</li>
+          <li data-lang="zh">安全私密——整个空间只属于你们</li>
+          <li data-lang="en">Neon-lit photo corners in every room</li>
+          <li data-lang="zh">每间包厢都有霓虹出片位</li>
+          <li data-lang="en">Cocktails &amp; mocktails to the room <em>— menu [to confirm] · 18+ · ID required</em></li>
+          <li data-lang="zh">鸡尾酒/无酒精特调直送包厢 <em>——菜单[待确认] · 18+ · 需证件</em></li>
+        </ul>
+        <a class="btn btn-gold" href="#book"><span data-lang-inline="en">Plan a Girls Night</span><span data-lang-inline="zh">安排姐妹局</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOD ================= -->
+<section id="food" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="spot flip">
+      <div class="spot-img reveal" style="aspect-ratio:16/11"><img src="venue-4.jpg" alt="The bar at Super K Karaoke &amp; Bar Auckland" loading="lazy"></div>
+      <div class="reveal">
+        <div class="eyebrow"><span data-lang-inline="en">Food &amp; Drinks</span><span data-lang-inline="zh">餐 &amp; 酒</span></div>
+        <h3 data-lang="en">From dinner to karaoke,<br><span style="background:var(--grad-gold);-webkit-background-clip:text;background-clip:text;color:transparent">keep the night going</span>.</h3>
+        <h3 data-lang="zh">从晚餐到K歌,这一夜不用转场</h3>
+        <div class="cn-title" data-lang="en">酒吧 + 餐食 + 包厢,一站式解决</div>
+        <div class="cn-title" data-lang="zh">Bar + kitchen + private rooms, all under one roof.</div>
+        <p data-lang="en">Super K is a karaoke &amp; bar with food — order to your room and never miss a chorus. Grab a seat at the glowing bar between songs, or keep the table stocked all night.</p>
+        <p data-lang="zh">Super K 是"KTV + 酒吧 + 餐"一体的空间:点单直接送进包厢,副歌一句都不错过;也可以在发光吧台小坐,慢慢续场。</p>
+        <div class="food-badges">
+          <span data-lang-inline="en">Bar service · 酒吧</span><span data-lang-inline="zh">酒吧 Bar Service</span>
+          <span data-lang-inline="en">Food menu [to confirm]</span><span data-lang-inline="zh">餐单 [待确认]</span>
+          <span data-lang-inline="en">Drinks menu [to confirm]</span><span data-lang-inline="zh">酒单 [待确认]</span>
+          <span data-lang-inline="en">Non-alcoholic options</span><span data-lang-inline="zh">无酒精选择</span>
+        </div>
+        <div class="compliance"><span data-lang-inline="en">Alcohol available to eligible customers only · 18+ · ID required · Drink responsibly</span><span data-lang-inline="zh">酒精饮品仅向符合条件的顾客供应 · 仅限18+ · 需出示证件 · 理性饮酒</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PACKAGES ================= -->
+<section class="packages" id="packages">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang-inline="en">Party Packages</span><span data-lang-inline="zh">派对套餐</span></div>
+      <h2 class="sec-title" data-lang="en">Packages built around<br><span class="neon">your occasion</span>.</h2>
+      <h2 class="sec-title" data-lang="zh">按你的聚会理由,<br>配好<span class="neon">整晚方案</span></h2>
+      <p class="sec-sub" data-lang="en">Package contents and pricing are being finalised with the venue — enquire now and we'll match tonight's best option to your group. [Package details to confirm]</p>
+      <p class="sec-sub" data-lang="zh">套餐内容与价格正在与门店最终确认中——欢迎先咨询,我们按人数与场景推荐当晚最合适的方案。[套餐详情待确认]</p>
+    </div>
+    <div class="pack-grid">
+      <div class="pack reveal">
+        <h3 data-lang="en">Birthday Package</h3><h3 data-lang="zh">生日派对套餐</h3>
+        <div class="cn" data-lang="en">生日派对套餐</div><div class="cn" data-lang="zh">Birthday Package</div>
+        <div class="pack-price"><span data-lang-inline="en">[Pricing to confirm]<br>价格待确认</span><span data-lang-inline="zh">[价格待确认]<br>Pricing to confirm</span></div>
+        <ul>
+          <li data-lang="en">Private room for your party [details to confirm]</li>
+          <li data-lang="zh">生日专属私密包厢 [细节待确认]</li>
+          <li data-lang="en">Cake-friendly setup [to confirm]</li>
+          <li data-lang="zh">蛋糕摆台与布置 [待确认]</li>
+          <li data-lang="en">Drinks &amp; food options [to confirm]</li>
+          <li data-lang="zh">酒水餐食组合 [待确认]</li>
+        </ul>
+        <a class="btn btn-neon" href="#book"><span data-lang-inline="en">Enquire Now</span><span data-lang-inline="zh">立即咨询</span></a>
+      </div>
+      <div class="pack hot reveal">
+        <h3 data-lang="en">Party Night Package</h3><h3 data-lang="zh">朋友局派对套餐</h3>
+        <div class="cn" data-lang="en">朋友局派对套餐</div><div class="cn" data-lang="zh">Party Night Package</div>
+        <div class="pack-price"><span data-lang-inline="en">[Pricing to confirm]<br>价格待确认</span><span data-lang-inline="zh">[价格待确认]<br>Pricing to confirm</span></div>
+        <ul>
+          <li data-lang="en">Room hire by session [details to confirm]</li>
+          <li data-lang="zh">按时段订房 [细节待确认]</li>
+          <li data-lang="en">Group drinks options [to confirm]</li>
+          <li data-lang="zh">多人酒水方案 [待确认]</li>
+          <li data-lang="en">Late-night sessions [hours to confirm]</li>
+          <li data-lang="zh">深夜场次 [营业时间待确认]</li>
+        </ul>
+        <a class="btn btn-gold" href="#book"><span data-lang-inline="en">Enquire Now</span><span data-lang-inline="zh">立即咨询</span></a>
+      </div>
+      <div class="pack reveal">
+        <h3 data-lang="en">Corporate Package</h3><h3 data-lang="zh">公司团建套餐</h3>
+        <div class="cn" data-lang="en">公司团建套餐</div><div class="cn" data-lang="zh">Corporate Package</div>
+        <div class="pack-price"><span data-lang-inline="en">[Pricing to confirm]<br>价格待确认</span><span data-lang-inline="zh">[价格待确认]<br>Pricing to confirm</span></div>
+        <ul>
+          <li data-lang="en">Team night &amp; year-end events [to confirm]</li>
+          <li data-lang="zh">团建/年末活动方案 [待确认]</li>
+          <li data-lang="en">Multi-room or venue hire [to confirm]</li>
+          <li data-lang="zh">多包厢或包场 [待确认]</li>
+          <li data-lang="en">Catering options [to confirm]</li>
+          <li data-lang="zh">餐饮配套 [待确认]</li>
+        </ul>
+        <a class="btn btn-neon" href="#book"><span data-lang-inline="en">Enquire Now</span><span data-lang-inline="zh">立即咨询</span></a>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--txt3);font-size:12.5px;margin-top:28px"><span data-lang-inline="en">All packages: 18+ only · ID required · Drink responsibly · Terms &amp; conditions apply</span><span data-lang-inline="zh">所有套餐:仅限18+ · 需出示证件 · 理性饮酒 · 以门店最终条款为准</span></p>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang-inline="en">Real Venue Gallery</span><span data-lang-inline="zh">门店实景</span></div>
+      <h2 class="sec-title" data-lang="en">See it before<br>you <span class="neon">sing it</span>.</h2>
+      <h2 class="sec-title" data-lang="zh">先看实景,<br>再来<span class="neon">开唱</span></h2>
+      <p class="sec-sub" data-lang="en">Every photo below was taken inside Super K, Grafton — no renders, no filters needed.</p>
+      <p class="sec-sub" data-lang="zh">以下每一张都拍摄于 Grafton 门店内部——不是效果图,也不需要滤镜。</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal reveal"><img src="venue-3.jpg" alt="Super K large party room with wrap-around LED screens" loading="lazy"></div>
+      <div class="gal reveal"><img src="venue-1.jpg" alt="Super K private room with neon lighting" loading="lazy"></div>
+      <div class="gal reveal"><img src="venue-2.jpg" alt="Super K mirrored corridor with brand lightboxes" loading="lazy"></div>
+      <div class="gal reveal"><img src="venue-6.jpg" alt="Super K neon sign corridor" loading="lazy"></div>
+      <div class="gal reveal"><img src="venue-4.jpg" alt="Super K glowing bar" loading="lazy"></div>
+      <div class="gal reveal"><img src="venue-5.jpg" alt="Super K astronaut theme lounge" loading="lazy"></div>
+      <div class="gal reveal"><img src="venue-7.jpg" alt="Super K corridor with planet LED art" loading="lazy"></div>
+    </div>
+    <p class="gal-note"><span data-lang-inline="en">Real photos · Super K Karaoke &amp; Bar, 3 Arawa St, Grafton, Auckland</span><span data-lang-inline="zh">真实拍摄 · Super K Karaoke &amp; Bar · 奥克兰 Grafton</span></p>
+  </div>
+</section>
+<div class="lightbox" id="lightbox"><img src="" alt="Super K gallery photo enlarged"></div>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">FAQ</div>
+      <h2 class="sec-title" data-lang="en">Good questions,<br><span class="neon">quick answers</span>.</h2>
+      <h2 class="sec-title" data-lang="zh">你想问的,<br>我们<span class="neon">一次答清</span></h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Do I need to book in advance?</span><span data-lang-inline="zh">需要提前预订吗?</span><span class="cn" data-lang-inline="en">需要提前预订吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">Booking ahead is strongly recommended for weekends, birthdays and groups — call 09-688 9688 or DM @superk_ktv on Instagram.</span><span data-lang-inline="zh">周末、生日和多人聚会强烈建议提前订房——电话 09-688 9688,或 Instagram 私信 @superk_ktv。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Can I walk in without a booking?</span><span data-lang-inline="zh">可以不订直接来吗(walk-in)?</span><span class="cn" data-lang-inline="en">可以直接walk-in吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">Walk-ins are subject to room availability on the night — <span class="tbc">[policy to confirm]</span>. Calling ahead is always the safe move.</span><span data-lang-inline="zh">Walk-in 视当晚房态而定——<span class="tbc">[政策待确认]</span>,建议先打个电话确认最稳妥。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Is Super K 18+?</span><span data-lang-inline="zh">Super K 是否仅限18岁以上?</span><span class="cn" data-lang-inline="en">是否仅限18+?</span></button><div class="faq-a"><div><span data-lang-inline="en">Super K operates a licensed bar, so alcohol service is strictly 18+ with ID. Entry policy for guests under 18: <span class="tbc">[to confirm]</span>.</span><span data-lang-inline="zh">Super K 设有持牌酒吧,酒精饮品严格仅限18岁以上并需出示证件。未满18岁能否入场:<span class="tbc">[待确认]</span>。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Do I need ID?</span><span data-lang-inline="zh">需要带证件吗?</span><span class="cn" data-lang-inline="en">需要带证件吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">Yes — bring a valid photo ID (passport, NZ driver licence or Kiwi Access Card) if you plan to order alcohol.</span><span data-lang-inline="zh">要——如需购买酒精饮品,请携带有效证件(护照、新西兰驾照或 Kiwi Access Card)。</span></span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Are the rooms really private?</span><span data-lang-inline="zh">包厢是完全私密的吗?</span><span class="cn" data-lang-inline="en">包厢完全私密吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">Yes. Every singing space at Super K is a fully private room — just your group, your songs, your volume.</span><span data-lang-inline="zh">是的。Super K 的每个唱歌空间都是独立私密包厢——只有你们这群人、你们的歌单、你们的音量。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">How many people fit in each room?</span><span data-lang-inline="zh">每间包厢能坐多少人?</span><span class="cn" data-lang-inline="en">每间能坐多少人?</span></button><div class="faq-a"><div><span data-lang-inline="en"><span class="tbc">[Room capacities to confirm]</span> — tell us your group size when booking and we'll match the right room.</span><span data-lang-inline="zh"><span class="tbc">[各房型人数待确认]</span>——订房时告诉我们人数,帮你匹配合适的包厢。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Do you offer food and drinks?</span><span data-lang-inline="zh">有餐食和酒水吗?</span><span class="cn" data-lang-inline="en">有餐食酒水吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">Yes — Super K is a karaoke &amp; bar with food, delivered straight to your room. Menus: <span class="tbc">[to confirm]</span>. 18+ · ID required · Drink responsibly.</span><span data-lang-inline="zh">有——Super K 是 KTV+酒吧+餐一体,餐酒直接送进包厢。菜单:<span class="tbc">[待确认]</span>。仅限18+ · 需证件 · 理性饮酒。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Can I host a birthday party?</span><span data-lang-inline="zh">可以办生日派对吗?</span><span class="cn" data-lang-inline="en">可以办生日派对吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">Absolutely — birthdays are our most-booked occasion. Cake is welcome; decoration options <span class="tbc">[to confirm]</span>.</span><span data-lang-inline="zh">当然——生日是我们最热门的场景。欢迎自带蛋糕;布置选项<span class="tbc">[待确认]</span>。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Can I book for corporate events?</span><span data-lang-inline="zh">公司活动可以预订吗?</span><span class="cn" data-lang-inline="en">公司活动可订吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">Yes — team nights, farewells and end-of-year parties. Multi-room and full venue hire: <span class="tbc">[to confirm]</span>. Enquire early for December.</span><span data-lang-inline="zh">可以——团建、欢送会、年末聚会都欢迎。多包厢/包场:<span class="tbc">[待确认]</span>。12月档期请尽早咨询。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">Is there parking nearby?</span><span data-lang-inline="zh">附近好停车吗?</span><span class="cn" data-lang-inline="en">附近好停车吗?</span></button><div class="faq-a"><div><span data-lang-inline="en">We're at 3 Arawa St, Grafton — minutes from the CBD. Dedicated parking info: <span class="tbc">[to confirm]</span>; ride-share drop-off is easy.</span><span data-lang-inline="zh">门店位于 Grafton 的 3 Arawa St,离市中心很近。专属停车信息:<span class="tbc">[待确认]</span>;打车/代驾下车都很方便。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">What languages are in the song library?</span><span data-lang-inline="zh">曲库有哪些语言?</span><span class="cn" data-lang-inline="en">曲库有哪些语言?</span></button><div class="faq-a"><div><span data-lang-inline="en">Expect a multilingual library — English, Chinese and more. Full language list: <span class="tbc">[to confirm]</span>.</span><span data-lang-inline="zh">曲库为多语言配置——中英文等。完整语言列表:<span class="tbc">[待确认]</span>。</span></div></div></div>
+      <div class="faq"><button class="faq-q"><span data-lang-inline="en">How do I book — phone, WeChat or Instagram?</span><span data-lang-inline="zh">怎么预订——电话/微信/IG?</span><span class="cn" data-lang-inline="en">怎么预订?</span></button><div class="faq-a"><div><span data-lang-inline="en">Phone 09-688 9688 is fastest. Instagram DM @superk_ktv also works. WeChat booking: <span class="tbc">[WeChat ID to confirm]</span>.</span><span data-lang-inline="zh">电话 09-688 9688 最快;也可以 Instagram 私信 @superk_ktv;微信预订:<span class="tbc">[微信号待确认]</span>。</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT / BOOK ================= -->
+<section class="contact" id="book">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow"><span data-lang-inline="en">Contact &amp; Book</span><span data-lang-inline="zh">联系 &amp; 预订</span></div>
+      <h2 class="sec-title" data-lang="en">Your room is one<br><span class="neon">call away</span>.</h2>
+      <h2 class="sec-title" data-lang="zh">你的包厢,<br>一个<span class="neon">电话的距离</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="c-card">
+          <h4><span data-lang-inline="en">Book by Phone</span><span data-lang-inline="zh">电话预订</span></h4>
+          <div class="c-big"><a href="tel:+6496889688">09-688 9688</a></div>
+          <p data-lang="en">The fastest way to lock in tonight's room. Tell us your date, time and group size.</p>
+          <p data-lang="zh">锁定包厢最快的方式。告诉我们日期、时间和人数即可。</p>
+          <div class="c-links">
+            <a class="btn btn-gold" href="tel:+6496889688"><span data-lang-inline="en">Call Now</span><span data-lang-inline="zh">立即拨打</span></a>
+            <a class="btn btn-neon" href="https://www.instagram.com/superk_ktv/" target="_blank" rel="noopener">@superk_ktv</a>
+            <a class="btn btn-ghost" href="#book"><span data-lang-inline="en">WeChat: [to confirm]</span><span data-lang-inline="zh">微信:[待确认]</span></a>
+          </div>
+        </div>
+        <div class="c-card">
+          <h4><span data-lang-inline="en">Find Us</span><span data-lang-inline="zh">门店地址</span></h4>
+          <div style="font-size:20px;font-weight:800">3 Arawa St, Grafton,<br>Auckland 1023, New Zealand</div>
+          <p data-lang="en">Minutes from Auckland CBD · easy ride-share drop-off</p>
+          <p data-lang="zh">近奥克兰市中心 · 打车直达门口</p>
+          <div class="c-links"><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Super+K+Karaoke+3+Arawa+St+Grafton+Auckland" target="_blank" rel="noopener"><span data-lang-inline="en">Open in Google Maps</span><span data-lang-inline="zh">打开谷歌地图</span></a></div>
+        </div>
+        <div class="c-card">
+          <h4><span data-lang-inline="en">Opening Hours</span><span data-lang-inline="zh">营业时间</span></h4>
+          <div class="hours-line"><b data-lang-inline="en">Hours</b><b data-lang-inline="zh">时间</b><span data-lang-inline="en">[To confirm] — call ahead</span><span data-lang-inline="zh">[待确认]——请电话确认</span></div>
+          <div class="hours-line"><b data-lang-inline="en">Late-night sessions</b><b data-lang-inline="zh">深夜场</b><span data-lang-inline="en">Open late — [to confirm]</span><span data-lang-inline="zh">营业至深夜——[待确认]</span></div>
+          <p style="margin-top:12px" data-lang="en">We open into the late night — exact hours are being confirmed with the venue. Phone 09-688 9688 before you head over.</p>
+          <p style="margin-top:12px" data-lang="zh">门店营业至深夜,准确时段正在与门店确认中,出发前请先致电 09-688 9688。</p>
+        </div>
+        <div class="compliance" style="margin-top:8px"><span data-lang-inline="en">18+ only · ID required · Drink responsibly · Alcohol available to eligible customers only</span><span data-lang-inline="zh">仅限18+ · 需出示证件 · 理性饮酒 · 酒精饮品仅向符合条件的顾客供应</span></div>
+      </div>
+      <div class="map-box reveal">
+        <iframe title="Super K Karaoke &amp; Bar map — 3 Arawa St, Grafton, Auckland" src="https://www.google.com/maps?q=3%20Arawa%20St%2C%20Grafton%2C%20Auckland%201023&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="logo.png" alt="SUPER K Karaoke &amp; Bar">
+        <p data-lang="en">Private karaoke rooms, bar &amp; food in Grafton, Auckland. “Super K, just for super you!”</p>
+        <p data-lang="zh">奥克兰 Grafton 私密KTV包厢 · 酒吧 · 餐。“Super K, just for super you!”</p>
+      </div>
+      <div class="foot-col">
+        <h5><span data-lang-inline="en">Visit</span><span data-lang-inline="zh">门店</span></h5>
+        <span>3 Arawa St, Grafton</span>
+        <span>Auckland 1023, NZ</span>
+        <a href="tel:+6496889688">09-688 9688</a>
+      </div>
+      <div class="foot-col">
+        <h5><span data-lang-inline="en">Explore</span><span data-lang-inline="zh">栏目</span></h5>
+        <a href="#rooms"><span data-lang-inline="en">Rooms</span><span data-lang-inline="zh">包厢</span></a>
+        <a href="#packages"><span data-lang-inline="en">Packages</span><span data-lang-inline="zh">套餐</span></a>
+        <a href="#gallery"><span data-lang-inline="en">Gallery</span><span data-lang-inline="zh">实景</span></a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h5><span data-lang-inline="en">Follow</span><span data-lang-inline="zh">关注</span></h5>
+        <a href="https://www.instagram.com/superk_ktv/" target="_blank" rel="noopener">Instagram @superk_ktv</a>
+        <span data-lang-inline="en">WeChat: [to confirm]</span><span data-lang-inline="zh">微信:[待确认]</span>
+        <span data-lang-inline="en">RED (Xiaohongshu): SuperK_KTV</span><span data-lang-inline="zh">小红书:SuperK_KTV</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 SUPER K ENTERTAINMENT LIMITED · Super K Karaoke &amp; Bar</span>
+      <span class="compliance" style="font-size:11px"><span data-lang-inline="en">18+ only · ID required · Drink responsibly</span><span data-lang-inline="zh">仅限18+ · 需出示证件 · 理性饮酒</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= STICKY MOBILE BAR ================= -->
+<div class="sticky-bar" id="stickyBar">
+  <a class="sb-call" href="tel:+6496889688">☎ <span data-lang-inline="en">Call</span><span data-lang-inline="zh">电话</span></a>
+  <a class="sb-book" href="#book">🎤 <span data-lang-inline="en">Book a Room</span><span data-lang-inline="zh">订包厢</span></a>
+  <a class="sb-ig" href="https://www.instagram.com/superk_ktv/" target="_blank" rel="noopener">IG DM</a>
+</div>
+
+<script>
+/* ===== language toggle ===== */
+const htmlEl=document.documentElement;
+function setLang(l){
+  htmlEl.classList.remove('lang-en','lang-zh');
+  htmlEl.classList.add('lang-'+l);
+  htmlEl.lang = l==='zh'?'zh':'en';
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.dataset.setlang===l));
+  try{localStorage.setItem('superk-lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang-btn').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.setlang)));
+try{const saved=localStorage.getItem('superk-lang'); if(saved)setLang(saved); else if((navigator.language||'').toLowerCase().startsWith('zh'))setLang('zh');}catch(e){}
+
+/* ===== nav scroll ===== */
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
+nav.classList.toggle('scrolled',scrollY>30);
+
+/* ===== burger ===== */
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>mm.classList.toggle('open'));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+
+/* ===== reveal on scroll ===== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ===== FAQ accordion ===== */
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>{
+  const f=q.parentElement;const was=f.classList.contains('open');
+  document.querySelectorAll('.faq.open').forEach(o=>o.classList.remove('open'));
+  if(!was)f.classList.add('open');
+}));
+
+/* ===== gallery lightbox ===== */
+const lb=document.getElementById('lightbox'),lbImg=lb.querySelector('img');
+document.querySelectorAll('.gal img').forEach(im=>im.parentElement.addEventListener('click',()=>{lbImg.src=im.src;lb.classList.add('open')}));
+lb.addEventListener('click',()=>lb.classList.remove('open'));
+addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
